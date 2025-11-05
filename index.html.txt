@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Lunexa AI - Soluții inteligente pentru afacerea ta</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Poppins', sans-serif;
+      background: linear-gradient(135deg, #0f172a, #1e293b);
+      color: #fff;
+      text-align: center;
+    }
+    header {
+      padding: 80px 20px 40px;
+    }
+    h1 {
+      font-size: 2.8rem;
+      color: #38bdf8;
+    }
+    h2 {
+      color: #f8fafc;
+      margin-top: 10px;
+      font-weight: 400;
+    }
+    section {
+      max-width: 900px;
+      margin: 50px auto;
+      padding: 0 20px;
+      line-height: 1.8;
+      text-align: left;
+    }
+    .highlight {
+      color: #38bdf8;
+      font-weight: 600;
+    }
+    .card {
+      background: rgba(255, 255, 255, 0.05);
+      border-radius: 16px;
+      padding: 25px;
+      margin-top: 30px;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+      transition: transform 0.3s ease;
+    }
+    .card:hover {
+      transform: translateY(-5px);
+    }
+    footer {
+      margin-top: 60px;
+      padding: 30px;
+      background: rgba(255,255,255,0.05);
+      font-size: 0.95rem;
+    }
+    a {
+      color: #38bdf8;
+      text-decoration: none;
+    }
+    a:hover {
+      text-decoration: underline;
+    }
+    .button {
+      display: inline-block;
+      background: #38bdf8;
+      color: #0f172a;
+      padding: 12px 25px;
+      border-radius: 30px;
+      margin-top: 20px;
+      font-weight: 600;
+      transition: background 0.3s;
+    }
+    .button:hover {
+      background: #0ea5e9;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Lunexa AI</h1>
+    <h2>Automatizăm viitorul afacerii tale</h2>
+  </header>
+
+  <section>
+    <p>
+      La <span class="highlight">Lunexa AI</span>, dezvoltăm <strong>chatboturi inteligente</strong> și 
+      <strong>agenți vocali personalizați</strong> care îți duc afacerea la următorul nivel. 
+      Fie că vrei un asistent AI care răspunde automat clienților tăi sau un voice agent care gestionează apelurile, 
+      noi îți oferim soluții moderne, eficiente și complet adaptate brandului tău.
+    </p>
+
+    <div class="card">
+      <h3>🤖 Voice Agent Personalizat</h3>
+      <p>
+        Agenții vocali Lunexa AI pot:
+        <ul>
+          <li>Prelua apeluri și oferi informații clienților 24/7</li>
+          <li>Programa întâlniri, comenzi sau rezervări automat</li>
+          <li>Reduce timpul de răspuns și costurile cu personalul</li>
+          <li>Se integrează cu CRM-ul sau website-ul tău</li>
+        </ul>
+      </p>
+    </div>
+
+    <div class="card">
+      <h3>💬 Chatbot Avansat</h3>
+      <p>
+        Chatboturile noastre bazate pe inteligență artificială pot răspunde instant întrebărilor clienților, 
+        pot colecta date, oferi suport tehnic sau ghida utilizatorii spre conversii. 
+        Totul personalizat pentru industria ta.
+      </p>
+    </div>
+
+    <div class="card">
+      <h3>🎯 Beneficiile colaborării cu noi</h3>
+      <ul>
+        <li>Răspunsuri automate 24/7</li>
+        <li>Creșterea eficienței și reducerea costurilor</li>
+        <li>Experiență de client îmbunătățită</li>
+        <li>Personalizare completă pentru brandul tău</li>
+      </ul>
+    </div>
+
+    <a href="mailto:lunexamedia1@gmail.com" class="button">Contactează-ne</a>
+  </section>
+
+  <footer>
+    <p>📧 Email: <a href="mailto:lunexamedia1@gmail.com">lunexamedia1@gmail.com</a></p>
+    <p>📸 Instagram: <a href="https://www.instagram.com/ai.lunexa" target="_blank">@ai.lunexa</a></p>
+    <p>© 2025 Lunexa AI - Toate drepturile rezervate</p>
+  </footer>
+</body>
+</html>
